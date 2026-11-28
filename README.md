@@ -1,12 +1,9 @@
 ## Learning data structures and algorithms in C
 
 My attempt at learing the basics of DSA and C at the same time by implementing basic data structures and algorithms.
+<br>
 
-### sources:
-- Mastering Algorithms with C - Kyle Loudon
-- https://dev.to
-- https://www.tutorialspoint.com/learn_c_by_examples/linked_list_programs_in_c.htm
-- https://medium.com/@Dev_Frank/c-linked-list-singly-linked-list-12aecb168834
+Using AI only to find bugs in my implementations, <strong><u> never </u></strong> to fix them for me
+<br>
 
-
-- AI to find bugs in my implementation, <strong> never </strong> to fix them for me
+Each data structure or algorithm has sources I used in their respective SOURCES.md file
